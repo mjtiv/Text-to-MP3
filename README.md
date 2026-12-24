@@ -23,7 +23,7 @@ Create personalized audio study guides from topic outlines,
 tables of contents, or your own notes using an AI assistant
 and Text-to-MP3 Version 3.0.
 
-![Text-to-MP3 Version 3.0 Workflow](Text-to-MP3-Infographic.webp)
+![Text-to-MP3 Version 3.0 Workflow](Text-to-MP3 Audio Book Infographic.png)
 
 ---
 
