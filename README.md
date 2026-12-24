@@ -17,6 +17,14 @@ Two versions are available:
 Both versions automatically generate MP3 files in the same
 directory as the original text file.
 
+## Practical Application – AI-Assisted Audio Study Guides
+
+Create personalized audio study guides from topic outlines,
+tables of contents, or your own notes using an AI assistant
+and Text-to-MP3 Version 3.0.
+
+![Text-to-MP3 Version 3.0 Workflow](Text-to-MP3-Infographic.webp)
+
 ---
 
 ## Version 1.0 – Google Text-to-Speech
