@@ -226,6 +226,25 @@ The following example files demonstrate the original and updated text-to-speech 
 - [`Testing.mp3`](Testing.mp3) – Version 1.0 Google Text-to-Speech example.
 - [`Testing_en-IE-EmilyNeural.mp3`](Testing_en-IE-EmilyNeural.mp3) – Version 3.0 Irish female neural narrator example.
 
+### Voice Demonstrations – Compare All Eight Narrators
+
+The [Voice_Tests](Voice_Tests/) directory contains a standardized law school-themed demonstration script and corresponding MP3 recordings generated using all eight neural narrator voices available in Version 3.0.
+
+Each recording uses the same source text, allowing users to directly compare pronunciation, pacing, intonation, clarity, and regional accents before selecting their preferred narrator.
+
+**Source Text:** [Testing_Law_School.txt](Voice_Tests/Testing_Law_School.txt)
+
+| Regional Accent | Female Narrator | Male Narrator |
+|---|---|---|
+| British | [Sonia](Voice_Tests/Testing_Law_School_en-GB-SoniaNeural.mp3) | [Ryan](Voice_Tests/Testing_Law_School_en-GB-RyanNeural.mp3) |
+| American | [Jenny](Voice_Tests/Testing_Law_School_en-US-JennyNeural.mp3) | [Guy](Voice_Tests/Testing_Law_School_en-US-GuyNeural.mp3) |
+| Australian | [Natasha](Voice_Tests/Testing_Law_School_en-AU-NatashaNeural.mp3) | [William](Voice_Tests/Testing_Law_School_en-AU-WilliamNeural.mp3) |
+| Irish | [Emily](Voice_Tests/Testing_Law_School_en-IE-EmilyNeural.mp3) | [Connor](Voice_Tests/Testing_Law_School_en-IE-ConnorNeural.mp3) |
+
+Users can download and listen to these recordings without installing Python or running the conversion utility.
+
+The directory also includes a copy of the Version 3.0 Python script for reproducing the demonstrations.
+
 ### Potential Applications
 
 - Audiobook generation
